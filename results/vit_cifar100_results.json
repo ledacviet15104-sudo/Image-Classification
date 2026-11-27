@@ -1,1 +1,14 @@
 
+{
+    "dataset": "CIFAR-100",
+    "model": "google/vit-base-patch16-224",
+    "method": "Pretrained ViT with frozen backbone",
+    "train_subset_size": 10000,
+    "test_subset_size": 2000,
+    "epochs": 1,
+    "batch_size": 64,
+    "train_loss": 0.2162,
+    "train_accuracy": 94.03,
+    "test_loss": 0.3232,
+    "test_accuracy": 91.15
+}
